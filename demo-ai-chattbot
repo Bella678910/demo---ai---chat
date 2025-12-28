@@ -1,0 +1,52 @@
+index.html
+<!DOCTYPE html>
+
+<html lang="sv">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Demo – AI-kundtjänst</title>
+
+</head>
+
+
+
+<body>
+
+  <main style="max-width: 720px; margin: 60px auto; font-family: Arial, sans-serif; padding: 0 16px;">
+
+    <h1>Demo – AI-kundtjänst</h1>
+
+    <p>Testa chatten nere i hörnet genom att ställa frågor.</p>
+
+
+
+    <h3>Exempel på frågor att testa:</h3>
+
+    <ul>
+
+      <li>Vad erbjuder ni?</li>
+
+      <li>Vad kostar det?</li>
+
+      <li>Hur kontaktar jag er?</li>
+
+      <li>Vilka tider har ni öppet?</li>
+
+    </ul>
+
+  </main>
+
+
+
+  <!-- Tidio Chat -->
+
+  <script src="https://code.tidio.co/cvcldwer4nf46szpgmgfny4qybomguss.js" async></script>
+
+</body>
+
+</html>
